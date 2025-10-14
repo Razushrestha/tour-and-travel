@@ -314,11 +314,111 @@ export async function GET() {
     <priority>0.7</priority>
   </url>
 
+  <!-- Tourism & Tour Services Pages -->
+  <url>
+    <loc>https://bromoadventure.com/tourist-places-kathmandu</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://bromoadventure.com/images/kathmandu-durbar-square.jpg</image:loc>
+      <image:title>Top Tourist Places in Kathmandu</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourist-places-lalitpur</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://bromoadventure.com/images/patan-durbar-square.jpg</image:loc>
+      <image:title>Tourist Places in Lalitpur Patan</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourism-in-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tour-and-travel-agency-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tour-guide-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourist-family-packages</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourism-board-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tour-operators-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourist-bus-kathmandu-pokhara</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourism-investment-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tour-and-travel-website</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tourna-op</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/tournament-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <url>
     <loc>https://bromoadventure.com/visa-information</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>

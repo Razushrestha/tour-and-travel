@@ -168,6 +168,7 @@ export default function Home() {
         {/* Navigation */}
         <nav className="hidden md:flex items-center gap-1 bg-white/20 backdrop-blur-sm rounded-full px-4 py-2">
           <Link href="/" className="bg-white text-gray-800 px-3 py-1.5 rounded-full text-sm font-medium">Home</Link>
+          <Link href="/tourism" className="text-white px-3 py-1.5 rounded-full text-sm font-medium hover:bg-white/10">Tourism</Link>
           <Link href="/trekking" className="text-white px-3 py-1.5 rounded-full text-sm font-medium hover:bg-white/10">Trekking</Link>
           <Link href="/tour" className="text-white px-3 py-1.5 rounded-full text-sm font-medium hover:bg-white/10">Tour</Link>
           <Link href="/climbing" className="text-white px-3 py-1.5 rounded-full text-sm font-medium hover:bg-white/10">Climbing</Link>
@@ -1268,20 +1269,20 @@ export default function Home() {
                   }}
                 >
                   <div>
-                    <div className="text-4xl mb-4 text-center">{testimonials[cardIndex].image}</div>
+                    <div className="text-4xl mb-4 text-center">{testimonials[cardIndex]?.image}</div>
                     <p className="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-4">
-                      "{testimonials[cardIndex].text}"
+                      "{testimonials[cardIndex]?.text}"
                     </p>
                   </div>
                   <div>
                     <div className="flex items-center justify-center mb-2">
-                      {[...Array(testimonials[cardIndex].rating)].map((_, i) => (
+                      {[...Array(testimonials[cardIndex]?.rating || 0)].map((_, i) => (
                         <span key={i} className="text-yellow-400 text-lg">⭐</span>
                       ))}
                     </div>
                     <div className="text-center">
-                      <p className="font-semibold text-gray-900 text-sm">{testimonials[cardIndex].name}</p>
-                      <p className="text-gray-500 text-xs">{testimonials[cardIndex].location}</p>
+                      <p className="font-semibold text-gray-900 text-sm">{testimonials[cardIndex]?.name}</p>
+                      <p className="text-gray-500 text-xs">{testimonials[cardIndex]?.location}</p>
                     </div>
                   </div>
                 </div>
@@ -1297,20 +1298,20 @@ export default function Home() {
                   }}
                 >
                   <div>
-                    <div className="text-4xl mb-4 text-center">{testimonials[cardIndex + 5].image}</div>
+                    <div className="text-4xl mb-4 text-center">{testimonials[cardIndex + 5]?.image}</div>
                     <p className="text-gray-700 text-sm leading-relaxed mb-4 line-clamp-4 font-medium">
-                      "{testimonials[cardIndex + 5].text}"
+                      "{testimonials[cardIndex + 5]?.text}"
                     </p>
                   </div>
                   <div>
                     <div className="flex items-center justify-center mb-2">
-                      {[...Array(testimonials[cardIndex + 5].rating)].map((_, i) => (
+                      {[...Array(testimonials[cardIndex + 5]?.rating || 0)].map((_, i) => (
                         <span key={i} className="text-yellow-400 text-lg">⭐</span>
                       ))}
                     </div>
                     <div className="text-center">
-                      <p className="font-semibold text-gray-900 text-sm">{testimonials[cardIndex + 5].name}</p>
-                      <p className="text-gray-600 text-xs">{testimonials[cardIndex + 5].location}</p>
+                      <p className="font-semibold text-gray-900 text-sm">{testimonials[cardIndex + 5]?.name}</p>
+                      <p className="text-gray-600 text-xs">{testimonials[cardIndex + 5]?.location}</p>
                     </div>
                   </div>
                 </div>

@@ -146,15 +146,19 @@ Disallow: /
 User-agent: Claude-Web
 Disallow: /
 
-# Sitemaps
+# Sitemaps - Tour and Travel Agency Nepal
 Sitemap: https://bromoadventure.com/sitemap.xml
+Sitemap: https://bromoadventure.com/sitemap-index.xml
 Sitemap: https://bromoadventure.com/sitemap-images.xml
 Sitemap: https://bromoadventure.com/sitemap-news.xml
 
-# Additional sitemaps for different content types
+# Tourism content sitemaps
 Sitemap: https://bromoadventure.com/trekking-sitemap.xml
 Sitemap: https://bromoadventure.com/tours-sitemap.xml
 Sitemap: https://bromoadventure.com/climbing-sitemap.xml
+Sitemap: https://bromoadventure.com/blog-sitemap.xml
+Sitemap: https://bromoadventure.com/destinations-sitemap.xml
+Sitemap: https://bromoadventure.com/services-sitemap.xml
 
 # Host directive (specify preferred domain)
 Host: https://bromoadventure.com

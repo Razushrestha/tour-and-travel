@@ -193,6 +193,81 @@ export async function GET() {
     <priority>0.65</priority>
   </url>
   
+  <!-- Tourism & Travel Guides -->
+  <url>
+    <loc>https://bromoadventure.com/blog/tour-and-travel-guide-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://bromoadventure.com/images/nepal-travel-guide.jpg</image:loc>
+      <image:title>Complete Tour and Travel Guide for Nepal</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourist-places-kathmandu-guide</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourist-places-lalitpur-patan</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourism-in-nepal-overview</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tour-guide-tips-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourist-family-travel-tips</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/choosing-tour-operator-nepal</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourism-board-nepal-guidelines</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tour-and-travel-agency-selection</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  
+  <url>
+    <loc>https://bromoadventure.com/blog/tourna-op-travel-app</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
+  </url>
+
   <!-- Seasonal Content -->
   <url>
     <loc>https://bromoadventure.com/blog/winter-trekking-nepal</loc>
